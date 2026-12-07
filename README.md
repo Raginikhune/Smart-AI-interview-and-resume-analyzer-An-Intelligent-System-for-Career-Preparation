@@ -1,0 +1,1 @@
+# Smart-AI-interview-and-resume-analyzer-An-Intelligent-System-for-Career-Preparation
